@@ -8,10 +8,20 @@ A bookshop page with no build step. One script tag from jsDelivr adds `<aiconnec
 
 On StackBlitz, the project installs and starts by itself. AI Wallet works on top level pages, so open the preview in its own tab with the arrow at the top right of the preview, then connect your AI from the chat. Inside the editor's preview, the chat shows the OpenRouter sign in.
 
-On your computer:
+### On your computer
+
+Use Node.js 20 or later and npm for this standalone example. Use Node.js 26 or later if you are building or
+testing the full AI Connect repository.
+
+For the chat to answer, install AI Wallet in your browser and connect an AI account, or sign in to OpenRouter from
+the chat. You can start the page and its MCP server without either one. You just won't get an answer until you
+connect an account.
+
+From the repository root:
 
 ```bash
-npm install
+cd examples/web-components
+npm ci
 npm start
 ```
 
